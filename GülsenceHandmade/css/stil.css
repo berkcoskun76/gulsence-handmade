@@ -251,8 +251,116 @@ form input[type="submit"]:hover {
     background-color: var(--metin);      
     box-shadow: 0 4px 12px rgba(88, 47, 14, 0.15);
 }
+/*--------------------ÜRÜNLER SAYFASI------------------*/
+.urunler {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
 
-/*-----------------TELEFON GÖRÜNÜMÜ--------------------*/
+.urunler h2 {
+    font-size: 32px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.urunler > p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.urunler .vurgu {
+    font-style: normal;
+    color: #9e3b3b;
+    font-weight: bold;
+}
+
+.urunlistesi {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.urunkarti {
+    background-color: #fff;
+    border: 1px solid #eaeaea;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.urunkarti:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.09);
+    border-color: #d5d5d5;
+}
+
+.urunresmi {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background-color: #f7f7f7;
+}
+
+.urunresmi img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.urunkarti:hover .urunresmi img {
+    transform: scale(1.07);
+}
+
+.urunkarti h3 {
+    font-size: 19px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.urunfiyat {
+    font-size: 18px;
+    font-weight: 700;
+    color: #9e3b3b;
+    text-align: center;
+    margin-bottom: 15px;
+    background-color: #fcf6f6;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px dashed #f0dede;
+}
+
+.sepete_ekle {
+    background-color: #2c2c2c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.sepete_ekle:hover {
+    background-color: #9e3b3b;
+    transform: scale(1.02);
+}
+
+
+/*--------------------TELEFON GÖRÜNÜMÜ--------------------*/
 
 
 @media (max-width: 768px) {
@@ -263,7 +371,6 @@ form input[type="submit"]:hover {
         border-radius: 12px;
     }
 
-    
     header {
         padding: 20px 10px 10px 10px;
     }
@@ -275,11 +382,10 @@ form input[type="submit"]:hover {
     header p {
         font-size: 0.95rem;
     }
-
     
     nav ul {
         flex-direction: column;  
-        align-items: center;     
+        align-items: center;    
         gap: 8px;                
     }
 
@@ -288,9 +394,20 @@ form input[type="submit"]:hover {
         width: 100%;
         text-align: center;
     }
-
     
     form {
         max-width: 100%;
+    }
+
+    
+    .urunlistesi {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .urunlistesi {
+        grid-template-columns: 1fr;
     }
 }
