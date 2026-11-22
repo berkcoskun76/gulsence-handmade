@@ -251,6 +251,64 @@ form input[type="submit"]:hover {
     background-color: var(--metin);      
     box-shadow: 0 4px 12px rgba(88, 47, 14, 0.15);
 }
+
+
+/*----------------------TABLO-------------------------*/
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 24px 0;
+    background-color: #FFFDF9;
+    border: 1px solid var(--kenar);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(88, 47, 14, 0.06);
+}
+
+caption {
+    text-align: left;
+    font-family: "Georgia", serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: var(--ana-renk);
+    margin-bottom: 12px;
+}
+
+thead th {
+    background-color: var(--ana-renk);
+    color: #FAEDCD;
+    font-weight: 600;
+    text-align: left;
+    padding: 14px 18px;
+    border-bottom: 2px solid var(--kenar);
+    border-right: 1px solid rgba(250, 237, 205, 0.2);
+}
+
+thead th:last-child {
+    border-right: none;
+}
+
+tbody td {
+    padding: 13px 18px;
+    color: var(--metin);
+    border-bottom: 1px solid var(--kenar);
+    border-right: 1px solid var(--kenar);
+}
+
+tbody td:last-child {
+    border-right: none;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: rgba(250, 237, 205, 0.5);
+    transition: background-color 0.2s ease;
+}
 /*--------------------ÜRÜNLER SAYFASI------------------*/
 .urunler {
     max-width: 1200px;
