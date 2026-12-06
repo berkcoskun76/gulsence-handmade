@@ -84,12 +84,29 @@ for (let i=0; i<buton.length;i++){
         }
 
         const secilen_urun=urunler[i];
+        let bulundu=false;
 
+        for (let j=0; j<sepet.length; j++){
+
+            if (sepet[j].ad===secilen_urun.ad){
+                if (sepet[j].adet){
+                    sepet[j].adet=sepet[j].adet+1;
+                }
+                else {
+                    sepet[j].adet=2;
+                }
+                bulundu=true;
+            }
+        }
+
+    if(!bulundu){
         sepet.push({
             ad:secilen_urun.ad,
             fiyat:secilen_urun.fiyat,
-            resim:secilen_urun.resim
+            resim:secilen_urun.resim,
+            adet:1
         });
+    }
         localStorage.setItem("sepet", JSON.stringify(sepet));
         buton[i].textContent = "Sepetinize eklendi";
 
