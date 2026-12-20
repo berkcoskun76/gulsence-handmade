@@ -5,24 +5,71 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Gülsence Handmade</title>
         <link rel="stylesheet" href="css/stil.css">
+        <script src="js/oturum.js" defer></script>
+        <script src="js/profilguncelle.js" defer></script>
     </head>
 
     <body>
         <header>
-        <a href="index.html"><img src="resim/GülsenceHandmade.jpg" alt="GülsenceHandmade Logosu" width="100"></a>
-        <h1>Gülsence Handmade</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html" cqqlass="aktif">Ana Sayfa</a></li>
-                <li><a href="hakkimizda.html">Hakkımızda</a></li>
-                <li><a href="urunler.html">Ürünler</a></li>
-                <li><a href="sepet.html">Sepetim</a></li>
-                <li><a href="giris.html">Giriş yap</a></li>
-                <li><a href="kayitol.html">Kayıt ol</a></li>      
-            </ul>
-        </nav>
+            <a href="index.html"><img src="resim/GülsenceHandmade.jpg" alt="GülsenceHandmade Logosu" width="100"></a>
+            <h1>Gülsence Handmade</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünler</a></li>
+                    <li><a href="sepet.html">Sepetim</a></li>
+                    <li><a href="giris.html">Giriş yap</a></li>
+                    <li><a href="kayitol.html">Kayıt ol</a></li>    
+                </ul>
+            </nav>
         </header>
         <main>
+            <section id="profil">
+            <h2>Profil Bilgileriniz</h2>
+            <form id="profil_form">
+                <p>
+                    <label for="profil_ad">Ad</label>
+                    <input type="text" id="profil_ad" name="ad" required>
+                </p>
+                <p>
+                    <label for="profil_soyad">Soyad</label>
+                    <input type="text" id="profil_soyad" name="soyad" required>
+                </p>
+                <p>
+                    <label for="profil_email">Email</label>
+                    <input type="email" id="profil_email" name="email" required>
+                </p>
+                <p>
+                    <label for="profil_telno">Telefon Numarası</label>
+                    <input type="tel" id="profil_telno" name="telno" required>
+                </p>
+                <p>
+                    <label for="profil_adres">Adres Bilgileriniz</label>
+                    <textarea id="profil_adres" name="adres" rows="3" cols="40" required></textarea>
+                </p>
+                <button type="submit">Bilgileri Güncelle</button>
+            </form>
+        </section>
+        <br><br><br>
+        <section id="sifre_degistirme">
+            <h2>Şifre Değiştir</h2>
+            <form id="sifre_form">
+                <p>
+                    <label for="eski_sifre">Eski Şifre</label>
+                    <input type="password" id="eski_sifre" name="eski_sifre" required>
+                </p>
+                <p>
+                    <label for="yeni_sifre">Yeni Şifre</label>
+                    <input type="password" id="yeni_sifre" name="yeni_sifre" required>
+                </p>
+                <p>
+                    <label for="yeni_sifre_tekrar">Yeni Şifre (Tekrar)</label>
+                    <input type="password" id="yeni_sifre_tekrar" name="yeni_sifre_tekrar" required>
+                </p>
+                <button type="submit">Şifreyi Güncelle</button>
+            </form>
+        </section>
 
         </main>
         <footer>

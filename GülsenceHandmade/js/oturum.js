@@ -10,6 +10,12 @@ if (aktif_kullanici!==null && menu_liste!==null) {
     const kullanici_li=document.createElement("li");
     kullanici_li.textContent="Merhaba, " + aktif_kullanici.ad;
 
+    const profil_li=document.createElement("li");
+    const profil_link=document.createElement("a");
+    profil_link.href="profil.html";
+    profil_link.textContent="Profil";
+    profil_li.appendChild(profil_link);
+
     const cikis_li=document.createElement("li");
     const cikis_link=document.createElement("a");
     cikis_link.href="#";
@@ -24,6 +30,8 @@ if (aktif_kullanici!==null && menu_liste!==null) {
 
     cikis_li.appendChild(cikis_link);
     menu_liste.appendChild(kullanici_li);
+    menu_liste.appendChild(profil_li);
     menu_liste.appendChild(cikis_li);
+
 }
 

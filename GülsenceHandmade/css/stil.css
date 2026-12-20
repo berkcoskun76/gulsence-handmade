@@ -416,7 +416,54 @@ tbody tr:hover {
     background-color: #9e3b3b;
     transform: scale(1.02);
 }
+/*-------------------İLETİŞİM---------------------------*/
 
+#iletisim {
+    margin-top: 32px;
+    padding: 22px 26px;
+    color: var(--metin);
+}
+
+#iletisim h2 {
+    margin-top: 0;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    font-size: 1.35rem;
+    color: var(--ana-renk);
+    border-bottom: 2px solid var(--vurgu-renk);
+}
+
+#iletisim ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#iletisim li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: var(--metin);
+}
+
+#iletisim li:last-child {
+    margin-bottom: 0;
+}
+
+#iletisim strong {
+    color: var(--ana-renk);
+}
+
+#iletisim a {
+    color: var(--baglanti-renk);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#iletisim a:hover {
+    color: var(--ana-renk);
+    border-bottom-color: var(--vurgu-renk);
+}
 
 /*--------------------TELEFON GÖRÜNÜMÜ--------------------*/
 
